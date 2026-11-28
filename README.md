@@ -1,4 +1,4 @@
-# voteship-app
+# VoteShip
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-voteship-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://voteship.app/
+VoteShip is an AI‑powered feature request management platform that helps product teams collect user feedback, automatically detect duplicate ideas, prioritize requests by revenue impact, and ship features efficiently. It offers a full REST API, real‑time webhooks, and integrations with tools like Stripe, enabling teams to close the feedback loop without vendor lock‑in. The service includes free plans, transparent pricing, and a developer portal for easy integration.
+
+**Areas:** AI · Feedback · Product Management · SaaS · Feature Prioritization
+
+## VoteShip on APIs.io
+
+Everything profiled for VoteShip is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/voteship-app/](https://apis.io/providers/voteship-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [VoteShip Activity API](https://apis.io/apis/voteship-app/voteship-app-activity-api/) — The Activity API from VoteShip, for activity.
+- [VoteShip AI API](https://apis.io/apis/voteship-app/voteship-app-ai-api/) — The Ai API from VoteShip, for ai.
+- [VoteShip Analytics API](https://apis.io/apis/voteship-app/voteship-app-analytics-api/) — The Analytics API from VoteShip, for analytics.
+- [VoteShip Import API](https://apis.io/apis/voteship-app/voteship-app-import-api/) — The Import API from VoteShip, for import.
+- [VoteShip Integrations API](https://apis.io/apis/voteship-app/voteship-app-integrations-api/) — The Integrations API from VoteShip, for integrations.
+- [VoteShip Posts API](https://apis.io/apis/voteship-app/voteship-app-posts-api/) — The Posts API from VoteShip, for posts.
+- [VoteShip Releases API](https://apis.io/apis/voteship-app/voteship-app-releases-api/) — The Releases API from VoteShip, for releases.
+- [VoteShip Roadmap API](https://apis.io/apis/voteship-app/voteship-app-roadmap-api/) — The Roadmap API from VoteShip, for roadmap.
+- [VoteShip Tags API](https://apis.io/apis/voteship-app/voteship-app-tags-api/) — The Tags API from VoteShip, for tags.
+- [VoteShip Users API](https://apis.io/apis/voteship-app/voteship-app-users-api/) — The Users API from VoteShip, for users.
+- [VoteShip VoteShip API](https://apis.io/apis/voteship-app/voteship-app-voteship-api-api/) — The VoteShip API API from VoteShip, for voteship api.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VoteShip Agentic Access](https://apis.io/agentic-access/voteship-app/voteship-app-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ActivityEntry](https://apis.io/schemas/voteship-app/voteship-app-activity-entry/)
+- [BoardUser](https://apis.io/schemas/voteship-app/voteship-app-board-user/)
+- [Pagination](https://apis.io/schemas/voteship-app/voteship-app-pagination/)
+- [Post](https://apis.io/schemas/voteship-app/voteship-app-post/)
+- [Release](https://apis.io/schemas/voteship-app/voteship-app-release/)
+- [Vote](https://apis.io/schemas/voteship-app/voteship-app-vote/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Voteship App Context](https://apis.io/jsonld/voteship-app/voteship-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VoteShip API Rules](https://apis.io/rules/voteship-app/voteship-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VoteShip Authentication](https://apis.io/security/voteship-app/voteship-app-authentication/)
+- [VoteShip Domain Security](https://apis.io/security/voteship-app/voteship-app-domain-security/)
+- [VoteShip Vulnerability Disclosure](https://apis.io/security/voteship-app/voteship-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VoteShip Plans Pricing](https://apis.io/plans/voteship-app/voteship-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://voteship.app/)
+- [Documentation](https://voteship.app/docs)
+- [API reference](https://voteship.app/developers)
+- [Pricing](https://voteship.app/pricing.md)
+- [Blog](https://voteship.app/blog)
+- [Terms of service](https://voteship.app/terms)
+- [Privacy policy](https://voteship.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 66.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 37.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/voteship-app/](https://apis.io/providers/voteship-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VoteShip: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/voteship-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
